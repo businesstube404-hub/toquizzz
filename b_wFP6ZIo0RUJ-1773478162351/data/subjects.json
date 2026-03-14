@@ -1,0 +1,97 @@
+{
+  "subjects": [
+    {
+      "id": "math",
+      "name": "الرياضيات",
+      "icon": "calculator",
+      "color": "#3b82f6",
+      "lessonsCount": 12,
+      "questionsCount": 180
+    },
+    {
+      "id": "arabic",
+      "name": "اللغة العربية",
+      "icon": "book-open",
+      "color": "#22c55e",
+      "lessonsCount": 15,
+      "questionsCount": 200
+    },
+    {
+      "id": "religion",
+      "name": "التربية الإسلامية",
+      "icon": "moon",
+      "color": "#d4a853",
+      "lessonsCount": 10,
+      "questionsCount": 150
+    },
+    {
+      "id": "history",
+      "name": "التاريخ",
+      "icon": "landmark",
+      "color": "#8b5cf6",
+      "lessonsCount": 14,
+      "questionsCount": 170
+    }
+  ],
+  "lessons": {
+    "math": [
+      { "id": "math-1", "name": "المشتقات", "questionsCount": 15 },
+      { "id": "math-2", "name": "التكامل", "questionsCount": 18 },
+      { "id": "math-3", "name": "النهايات", "questionsCount": 12 },
+      { "id": "math-4", "name": "المتتاليات والمتسلسلات", "questionsCount": 15 },
+      { "id": "math-5", "name": "الدوال المثلثية", "questionsCount": 14 },
+      { "id": "math-6", "name": "المعادلات التفاضلية", "questionsCount": 16 },
+      { "id": "math-7", "name": "الأعداد المركبة", "questionsCount": 12 },
+      { "id": "math-8", "name": "المصفوفات", "questionsCount": 15 },
+      { "id": "math-9", "name": "الاحتمالات", "questionsCount": 14 },
+      { "id": "math-10", "name": "الإحصاء", "questionsCount": 13 },
+      { "id": "math-11", "name": "الهندسة الفراغية", "questionsCount": 18 },
+      { "id": "math-12", "name": "البرمجة الخطية", "questionsCount": 8 }
+    ],
+    "arabic": [
+      { "id": "arabic-1", "name": "النحو - المرفوعات", "questionsCount": 14 },
+      { "id": "arabic-2", "name": "النحو - المنصوبات", "questionsCount": 15 },
+      { "id": "arabic-3", "name": "النحو - المجرورات", "questionsCount": 12 },
+      { "id": "arabic-4", "name": "الصرف", "questionsCount": 16 },
+      { "id": "arabic-5", "name": "البلاغة - البيان", "questionsCount": 14 },
+      { "id": "arabic-6", "name": "البلاغة - المعاني", "questionsCount": 13 },
+      { "id": "arabic-7", "name": "البلاغة - البديع", "questionsCount": 12 },
+      { "id": "arabic-8", "name": "الأدب - الشعر الجاهلي", "questionsCount": 14 },
+      { "id": "arabic-9", "name": "الأدب - الشعر الإسلامي", "questionsCount": 13 },
+      { "id": "arabic-10", "name": "الأدب - الشعر الحديث", "questionsCount": 15 },
+      { "id": "arabic-11", "name": "النثر والمقالة", "questionsCount": 12 },
+      { "id": "arabic-12", "name": "القصة والرواية", "questionsCount": 11 },
+      { "id": "arabic-13", "name": "الإملاء", "questionsCount": 10 },
+      { "id": "arabic-14", "name": "التعبير الكتابي", "questionsCount": 12 },
+      { "id": "arabic-15", "name": "الاستيعاب والفهم", "questionsCount": 17 }
+    ],
+    "religion": [
+      { "id": "religion-1", "name": "القرآن الكريم - التلاوة", "questionsCount": 15 },
+      { "id": "religion-2", "name": "القرآن الكريم - التفسير", "questionsCount": 18 },
+      { "id": "religion-3", "name": "الحديث الشريف", "questionsCount": 16 },
+      { "id": "religion-4", "name": "العقيدة الإسلامية", "questionsCount": 14 },
+      { "id": "religion-5", "name": "الفقه الإسلامي - العبادات", "questionsCount": 15 },
+      { "id": "religion-6", "name": "الفقه الإسلامي - المعاملات", "questionsCount": 14 },
+      { "id": "religion-7", "name": "السيرة النبوية", "questionsCount": 16 },
+      { "id": "religion-8", "name": "الأخلاق الإسلامية", "questionsCount": 12 },
+      { "id": "religion-9", "name": "النظام الاجتماعي في الإسلام", "questionsCount": 15 },
+      { "id": "religion-10", "name": "قضايا معاصرة", "questionsCount": 15 }
+    ],
+    "history": [
+      { "id": "history-1", "name": "الحضارات القديمة", "questionsCount": 14 },
+      { "id": "history-2", "name": "التاريخ الإسلامي - الخلفاء الراشدون", "questionsCount": 15 },
+      { "id": "history-3", "name": "الدولة الأموية", "questionsCount": 13 },
+      { "id": "history-4", "name": "الدولة العباسية", "questionsCount": 14 },
+      { "id": "history-5", "name": "الحروب الصليبية", "questionsCount": 12 },
+      { "id": "history-6", "name": "الدولة العثمانية", "questionsCount": 15 },
+      { "id": "history-7", "name": "التاريخ العربي الحديث", "questionsCount": 14 },
+      { "id": "history-8", "name": "القضية الفلسطينية", "questionsCount": 16 },
+      { "id": "history-9", "name": "تاريخ الأردن", "questionsCount": 15 },
+      { "id": "history-10", "name": "الحرب العالمية الأولى", "questionsCount": 12 },
+      { "id": "history-11", "name": "الحرب العالمية الثانية", "questionsCount": 13 },
+      { "id": "history-12", "name": "الحرب الباردة", "questionsCount": 11 },
+      { "id": "history-13", "name": "الثورة العربية الكبرى", "questionsCount": 14 },
+      { "id": "history-14", "name": "حركات التحرر العربية", "questionsCount": 12 }
+    ]
+  }
+}
